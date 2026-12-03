@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1200" role="img" aria-labelledby="title desc">
+  <title id="title">Storyboard layout placeholder</title>
+  <desc id="desc">A nine-panel monochrome storyboard template with abstract thumbnail compositions.</desc>
+  <defs>
+    <pattern id="grid" width="100" height="100" patternUnits="userSpaceOnUse">
+      <path d="M100 0H0V100" fill="none" stroke="#151513" stroke-opacity=".08"/>
+    </pattern>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 .1 0"/>
+    </filter>
+  </defs>
+  <rect width="1600" height="1200" fill="#e3e0d9"/>
+  <rect width="1600" height="1200" fill="url(#grid)"/>
+  <text x="80" y="84" fill="#111" font-family="Arial, sans-serif" font-size="13" letter-spacing="5">SEQUENCE / STORYBOARD TEMPLATE</text>
+  <text x="1520" y="84" fill="#111" opacity=".55" font-family="Arial, sans-serif" font-size="12" letter-spacing="3" text-anchor="end">PLACEHOLDER MATERIAL</text>
+  <g fill="#b8b5ae" stroke="#171715" stroke-width="2">
+    <rect x="80" y="130" width="457" height="272"/>
+    <rect x="571" y="130" width="457" height="272"/>
+    <rect x="1062" y="130" width="458" height="272"/>
+    <rect x="80" y="464" width="457" height="272"/>
+    <rect x="571" y="464" width="457" height="272"/>
+    <rect x="1062" y="464" width="458" height="272"/>
+    <rect x="80" y="798" width="457" height="272"/>
+    <rect x="571" y="798" width="457" height="272"/>
+    <rect x="1062" y="798" width="458" height="272"/>
+  </g>
+  <g stroke="#111" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="296" cy="248" r="42" fill="#111"/>
+    <path d="M130 368c80-121 172-36 221-100 37-49 84 38 149 12" stroke-width="3"/>
+    <path d="M836 201 733 329h91l-71 48" stroke-width="6"/>
+    <circle cx="1225" cy="280" r="80" stroke-width="2"/>
+    <path d="M1190 279h72m-36-36v72" stroke-width="2"/>
+    <path d="M127 577h347M127 619h250M127 661h295" stroke-width="2" opacity=".55"/>
+    <circle cx="814" cy="600" r="55" fill="#171715"/>
+    <path d="M795 570v60l48-30Z" fill="#e3e0d9" stroke="none"/>
+    <path d="M1110 708c100-223 175-230 357-167" stroke-width="5"/>
+    <path d="M1174 908c41-64 95-73 138-14 39 53 73 45 159 18" stroke-width="4"/>
+    <path d="M752 923c68-78 148-53 183 22 31 66-77 94-132 63" stroke-width="3"/>
+    <path d="M1215 921h140m-70-70v140" stroke-width="2"/>
+  </g>
+  <g fill="#111" font-family="Arial, sans-serif" font-size="12" letter-spacing="2">
+    <text x="96" y="426">SHOT 01</text><text x="587" y="426">SHOT 02</text><text x="1078" y="426">SHOT 03</text>
+    <text x="96" y="760">SHOT 04</text><text x="587" y="760">SHOT 05</text><text x="1078" y="760">SHOT 06</text>
+    <text x="96" y="1094">SHOT 07</text><text x="587" y="1094">SHOT 08</text><text x="1078" y="1094">SHOT 09</text>
+  </g>
+  <rect width="1600" height="1200" filter="url(#grain)" opacity=".75"/>
+</svg>

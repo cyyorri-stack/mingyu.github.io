@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Miao and Gu character-design artwork placeholder</title>
+  <desc id="desc">Two abstract cat-like character silhouettes in a minimal monochrome graphic space.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#f0eee8"/>
+      <stop offset="1" stop-color="#c2bfb8"/>
+    </linearGradient>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency=".84" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 .13 0"/>
+    </filter>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#bg)"/>
+  <path d="M0 0h1600v1000H0Z" fill="none" stroke="#111" stroke-opacity=".15" stroke-width="2"/>
+  <circle cx="1085" cy="455" r="307" fill="#6a6863" opacity=".2"/>
+  <circle cx="1085" cy="455" r="199" fill="none" stroke="#1c1c1a" stroke-opacity=".25"/>
+  <path d="M0 805c345-69 590-20 815 55 318 106 531 52 785-52v192H0Z" fill="#77746e"/>
+  <path d="M0 875c238-32 470 59 758 58 337-1 572-103 842-33v100H0Z" fill="#292825"/>
+  <g fill="#0b0b0a">
+    <path d="M535 830c-93-71-118-249-47-373 44-77 131-109 198-71 44 25 67 72 79 122 11 44 16 79 42 101 23 19 52 10 95 20 82 20 121 81 100 148-23 74-112 105-200 96l-267-43Z"/>
+    <path d="m532 417-4-166 108 93Z"/>
+    <path d="m781 365 94-107 19 164Z"/>
+    <path d="M1052 824c-70-97 6-227 108-277 78-38 179-18 219 74 36 84 4 194-69 253-91 75-193 37-258-50Z"/>
+    <path d="m1084 554-84-111 134 34Z"/>
+    <path d="m1278 502 85-96 10 135Z"/>
+  </g>
+  <g fill="#efede7">
+    <ellipse cx="684" cy="540" rx="34" ry="19" transform="rotate(-7 684 540)"/>
+    <ellipse cx="832" cy="557" rx="29" ry="15" transform="rotate(8 832 557)"/>
+    <path d="m761 612 23 11-24 9Z"/>
+    <ellipse cx="1171" cy="671" rx="26" ry="15"/>
+    <ellipse cx="1295" cy="686" rx="23" ry="13"/>
+    <path d="m1233 728 18 8-19 8Z"/>
+  </g>
+  <path d="M646 729c35 25 78 30 118 8M1169 780c30 23 63 24 93 5" fill="none" stroke="#efede7" stroke-width="3"/>
+  <path d="M678 589c-92 0-151-38-190-112M845 604c-16-82-62-137-132-187M1162 697c-60-18-102-57-124-111M1300 722c33-38 61-77 77-123" fill="none" stroke="#efede7" stroke-width="2" opacity=".35"/>
+  <text x="87" y="97" fill="#151513" opacity=".68" font-family="Arial, sans-serif" font-size="14" letter-spacing="6">CHARACTER DESIGN / GAME VISUAL DEVELOPMENT</text>
+  <text x="1515" y="932" fill="#efede7" opacity=".72" font-family="Georgia, serif" font-size="55" letter-spacing="-2" text-anchor="end">MIAO &amp; GU</text>
+  <text x="1514" y="966" fill="#efede7" opacity=".46" font-family="Arial, sans-serif" font-size="11" letter-spacing="4" text-anchor="end">CHARACTER STUDY / 05</text>
+  <rect width="1600" height="1000" filter="url(#grain)" opacity=".82"/>
+</svg>

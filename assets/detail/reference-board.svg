@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">Visual reference board placeholder</title>
+  <desc id="desc">A wide monochrome research-board composition with abstract reference fragments.</desc>
+  <defs>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency=".82" numOctaves="4" stitchTiles="stitch"/>
+      <feColorMatrix values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 .12 0"/>
+    </filter>
+  </defs>
+  <rect width="1600" height="900" fill="#bfbcb4"/>
+  <rect x="48" y="52" width="695" height="795" fill="#171715"/>
+  <rect x="769" y="52" width="783" height="366" fill="#e2dfd8"/>
+  <rect x="769" y="445" width="379" height="402" fill="#77746e"/>
+  <rect x="1175" y="445" width="377" height="402" fill="#2e2d2a"/>
+  <circle cx="388" cy="364" r="208" fill="#77746f" opacity=".38"/>
+  <path d="M48 694c158-124 327-42 431 65 86 88 187 81 264-10v98H48Z" fill="#ece9e2"/>
+  <path d="M769 418c104-229 285-269 431-154 113 90 204 92 352-33v187H769Z" fill="#a4a19a"/>
+  <path d="M1175 847c32-207 117-318 236-332 49-6 99 9 141 44v288Z" fill="#d4d1ca"/>
+  <g fill="none" stroke="#eeeae3" stroke-width="1.5">
+    <circle cx="388" cy="364" r="153"/>
+    <circle cx="388" cy="364" r="257"/>
+    <path d="M48 364h680M388 52v795"/>
+    <path d="M835 279h630M835 303h450"/>
+    <path d="m822 605 158-105 145 152"/>
+    <path d="M1200 586h315M1200 616h264M1200 646h300"/>
+  </g>
+  <g fill="#171715">
+    <circle cx="388" cy="321" r="30"/>
+    <path d="M332 525c4-112 24-147 59-147 39 0 56 51 61 147Z"/>
+    <path d="M92 744h180M92 769h135M92 794h205" stroke="#171715" stroke-width="2"/>
+  </g>
+  <text x="92" y="93" fill="#f0ede6" font-family="Arial, sans-serif" font-size="12" letter-spacing="4">REFERENCE / TEXTURE / LIGHT / RHYTHM</text>
+  <text x="817" y="91" fill="#171715" opacity=".64" font-family="Arial, sans-serif" font-size="12" letter-spacing="4">VISUAL RESEARCH BOARD</text>
+  <text x="1512" y="799" fill="#f0ede6" opacity=".7" font-family="Georgia, serif" font-size="32" text-anchor="end">Reference 00</text>
+  <rect width="1600" height="900" filter="url(#grain)" opacity=".8"/>
+</svg>

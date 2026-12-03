@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1200" role="img" aria-labelledby="title desc">
+  <title id="title">Character study layout placeholder</title>
+  <desc id="desc">A monochrome character development sheet with silhouette and form studies.</desc>
+  <defs>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency=".77" numOctaves="4" stitchTiles="stitch"/>
+      <feColorMatrix values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 .13 0"/>
+    </filter>
+  </defs>
+  <rect width="1600" height="1200" fill="#dad7d0"/>
+  <path d="M0 770h1600v430H0Z" fill="#a6a39c"/>
+  <path d="M0 770h1600" stroke="#1b1b19" opacity=".35"/>
+  <g stroke="#171715" stroke-opacity=".16">
+    <path d="M400 0v1200M800 0v1200M1200 0v1200"/>
+    <path d="M0 400h1600M0 800h1600"/>
+  </g>
+  <g fill="#171715">
+    <circle cx="215" cy="277" r="78"/>
+    <path d="M113 941c-5-224 20-447 100-531 60-63 143-16 149 88 7 130-8 300-3 443Z"/>
+    <circle cx="592" cy="338" r="98"/>
+    <path d="M477 1007c4-196 2-397 98-532 45-64 143-37 163 50 33 139 8 301 0 482Z"/>
+    <circle cx="1024" cy="269" r="91"/>
+    <path d="M894 983c25-220 34-420 126-520 56-61 154-14 154 79 0 155-39 282-28 441Z"/>
+  </g>
+  <g fill="none" stroke="#efede7" stroke-width="2">
+    <circle cx="215" cy="277" r="108"/>
+    <circle cx="592" cy="338" r="132"/>
+    <circle cx="1024" cy="269" r="122"/>
+    <path d="M215 385v-2M592 471v-2M1024 391v-2"/>
+    <path d="M215 385v542M592 471v500M1024 391v478"/>
+  </g>
+  <g fill="none" stroke="#171715" stroke-width="1.5" opacity=".65">
+    <path d="M70 1070h1180"/>
+    <path d="M70 1093h880"/>
+    <path d="M70 1116h1020"/>
+  </g>
+  <circle cx="1356" cy="610" r="230" fill="none" stroke="#131311" stroke-width="2"/>
+  <circle cx="1356" cy="610" r="150" fill="none" stroke="#131311" stroke-width="2" stroke-dasharray="6 8"/>
+  <path d="M1356 386v448M1132 610h448" stroke="#131311" stroke-width="1"/>
+  <text x="77" y="85" fill="#111" font-family="Arial, sans-serif" font-size="13" letter-spacing="5">CHARACTER DEVELOPMENT / FORM &amp; SILHOUETTE</text>
+  <text x="1525" y="1147" fill="#111" opacity=".55" font-family="Arial, sans-serif" font-size="11" letter-spacing="3" text-anchor="end">REPLACE WITH PROJECT-SPECIFIC STUDIES</text>
+  <rect width="1600" height="1200" filter="url(#grain)" opacity=".8"/>
+</svg>

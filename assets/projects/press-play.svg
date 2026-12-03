@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1600" role="img" aria-labelledby="title desc">
+  <title id="title">Press Play animation artwork placeholder</title>
+  <desc id="desc">A dark cinematic frame with a luminous circular form and an abstract play symbol.</desc>
+  <defs>
+    <radialGradient id="glow" cx=".62" cy=".4" r=".55">
+      <stop offset="0" stop-color="#d8d5cc"/>
+      <stop offset=".45" stop-color="#716f69"/>
+      <stop offset="1" stop-color="#0c0c0c"/>
+    </radialGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#fff" stop-opacity=".6"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="35"/></filter>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency=".82" numOctaves="4" stitchTiles="stitch"/>
+      <feColorMatrix values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 .16 0"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="1600" fill="#090909"/>
+  <circle cx="750" cy="635" r="510" fill="url(#glow)" opacity=".92" filter="url(#blur)"/>
+  <circle cx="750" cy="635" r="405" fill="none" stroke="#f0eee7" stroke-opacity=".32" stroke-width="1"/>
+  <circle cx="750" cy="635" r="329" fill="none" stroke="#f0eee7" stroke-opacity=".14" stroke-width="1"/>
+  <path d="M649 509 896 635 649 761Z" fill="#f2f0e9"/>
+  <path d="M97 0h210L731 1600H521Z" fill="url(#beam)" opacity=".08"/>
+  <path d="M936 0h154L664 1600H510Z" fill="url(#beam)" opacity=".055"/>
+  <g fill="none" stroke="#ece9e2" stroke-opacity=".16">
+    <path d="M100 1228h1000"/>
+    <path d="M100 1250h1000"/>
+    <path d="M100 1272h1000"/>
+    <path d="M100 1294h1000"/>
+    <path d="M100 1316h1000"/>
+  </g>
+  <text x="85" y="105" fill="#efede6" opacity=".65" font-family="Arial, sans-serif" font-size="14" letter-spacing="6">3D ANIMATED SHORT / IN DEVELOPMENT</text>
+  <text x="86" y="1435" fill="#efede6" font-family="Georgia, serif" font-size="132" letter-spacing="-7">PRESS</text>
+  <text x="86" y="1535" fill="#efede6" font-family="Georgia, serif" font-size="132" letter-spacing="-7" text-anchor="start">PLAY</text>
+  <text x="1114" y="1532" fill="#efede6" opacity=".6" font-family="Arial, sans-serif" font-size="16" letter-spacing="4" text-anchor="end">STUDY 02</text>
+  <rect width="1200" height="1600" filter="url(#grain)" opacity=".9"/>
+</svg>

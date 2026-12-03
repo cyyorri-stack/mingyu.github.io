@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1200" role="img" aria-labelledby="title desc">
+  <title id="title">Solace concept artwork placeholder</title>
+  <desc id="desc">Abstract monochrome landscape with two quiet figures and a pale circular form.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e8e6e0"/>
+      <stop offset=".55" stop-color="#c8c5bf"/>
+      <stop offset="1" stop-color="#9e9b95"/>
+    </linearGradient>
+    <linearGradient id="figure" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#252522"/>
+      <stop offset="1" stop-color="#080808"/>
+    </linearGradient>
+    <filter id="soft">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency=".75" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 .13 0"/>
+    </filter>
+  </defs>
+  <rect width="1600" height="1200" fill="url(#sky)"/>
+  <circle cx="1090" cy="320" r="185" fill="#f0eee8" opacity=".68" filter="url(#soft)"/>
+  <path d="M0 786C230 708 421 752 619 806c239 65 394 30 548-54 176-96 316-71 433 5v443H0Z" fill="#817e78"/>
+  <path d="M0 922c250-59 439-37 652 26 235 69 434 65 610-20 141-68 256-50 338 3v269H0Z" fill="#4a4945"/>
+  <path d="M0 1027c281-34 515 52 772 65 292 15 513-80 828-30v138H0Z" fill="#1d1d1b"/>
+  <path d="M407 835c-67-86-60-188 12-238 72-51 145-5 164 83 23 107-28 171 3 220 27 42 130 4 161 74H357c5-58 22-93 50-139Z" fill="url(#figure)"/>
+  <circle cx="480" cy="489" r="87" fill="#111"/>
+  <path d="M415 1015c-13-144-4-313 50-417 19-37 63-36 83 4 44 89 60 264 53 413Z" fill="#0b0b0b"/>
+  <path d="M960 760c42-111 16-255 85-301 66-44 145 13 123 134-13 72-61 131-27 218 22 56 101 72 142 157H916c10-76 23-134 44-208Z" fill="#242421" opacity=".9"/>
+  <circle cx="1063" cy="405" r="65" fill="#1c1c1a"/>
+  <path d="M1009 968c5-129 33-268 62-330 34-73 122-61 146 16 24 78 25 233 30 314Z" fill="#1e1e1c"/>
+  <line x1="120" y1="153" x2="620" y2="153" stroke="#171715" stroke-opacity=".45"/>
+  <text x="120" y="136" fill="#171715" opacity=".66" font-family="Arial, sans-serif" font-size="15" letter-spacing="5">VISUAL DEVELOPMENT / STUDY 01</text>
+  <text x="1420" y="139" fill="#171715" opacity=".66" font-family="Georgia, serif" font-size="30" text-anchor="end">SOLACE</text>
+  <rect width="1600" height="1200" filter="url(#grain)" opacity=".8"/>
+</svg>
