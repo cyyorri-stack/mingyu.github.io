@@ -19,28 +19,17 @@ export const site = {
     "Experimental animation",
     "Technology and art",
   ],
-  approach:
-    "An evolving practice centered on how image, motion, and sound can make an inner world tangible. Replace this paragraph with your own artistic approach.",
   skills: {
     "3D & Animation": "3D modelling, look development, lighting, rendering, animation, visual effects",
     "Design & Concept": "Character design, visual development, environment design, storyboarding",
     "Motion & Media": "Motion graphics, compositing, interactive media, experimental animation",
-  },
-  education: {
-    institution: "Add institution",
-    degree: "Add degree or program",
-    dates: "Add dates",
   },
   cv: {
     label: "Download CV",
     href: "",
   },
   social: {
-    email: "",
-    instagram: "",
-    artstation: "",
-    behance: "",
-    linkedin: "",
+    email: "CAI868@outlook.com",
   },
 };
 
