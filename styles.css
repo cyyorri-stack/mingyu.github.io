@@ -794,7 +794,7 @@ main {
 }
 
 .text-link:hover span {
-  transform: translate(3px, 3px);
+  transform: translate(3px, -3px);
 }
 
 .interior-intro {
@@ -997,7 +997,7 @@ main {
   font-family: var(--serif);
   font-size: clamp(27px, 3vw, 50px);
   letter-spacing: -0.035em;
-  line-height: 1.1;
+  line-height: 1;
 }
 
 .interest-list span {
@@ -1239,7 +1239,7 @@ main {
 }
 
 .back-link:hover span {
-  transform: translate(-3px, 0);
+  transform: translateX(-3px);
 }
 
 .project-title-block {
@@ -2244,4 +2244,3 @@ main {
     transform: none;
   }
 }
-```
