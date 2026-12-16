@@ -112,9 +112,10 @@ export const projects = [
     category: "3D Character Design",
     shortDescription:
       "Project description and visual development notes are ready to be added.",
-    cover: "./assets/projects/solace.svg",
+    cover: "./assets/projects/Syl_Cover.png",
+    coverLayout: "wide",
     coverAlt:
-      "Monochrome concept-art placeholder with two abstract figures in a soft landscape",
+      "Sylvora final character artwork",
     intro:
       "A developing visual development study. Add the project's central idea, emotional territory, and intended form here.",
     contribution:
@@ -122,16 +123,16 @@ export const projects = [
     credits: "Editable credit line / Add collaborators only when confirmed.",
     gallery: [
       {
-        type: "Syl_Render with Scene2_ps",
-        src: "./assets/projects/solace.svg",
-        alt: "Full project cover artwork placeholder",
-        caption: "Cover artwork / Replace with final image",
+        type: "image",
+        src: "./assets/projects/Syl_Render with Scene2_ps.png",
+        alt: "Sylvora 3D character render with scene",
+        caption: "Sylvora / Final character render",
       },
       ...sharedGallery,
     ],
     videos: [],
     sections: sharedSections({
-      title: "Solace",
+      title: "Sylvora",
     }),
   },
   {
@@ -141,18 +142,24 @@ export const projects = [
     category: "3D Animation",
     shortDescription:
       "Project synopsis, format, duration, and production notes are ready to be added.",
-    cover: "./assets/projects/press-play.svg",
-    coverLayout: "portrait",
+    cover: "./assets/projects/Press Play_Cover for web.png",
+    coverLayout: "wide",
     coverAlt:
-      "Monochrome 3D animation placeholder with a dark screen and abstract play symbol",
+      "Press Play 3D animated short film cover artwork",
     intro:
       "Sylvora was born from the first cycle of dawn and dusk. She is an ancient deity who governs both the endless flow and the eternal return of time.",
     gallery: [
       {
-        type: "CoverPage1-1",
-        src: "./assets/projects/press-play.svg",
-        alt: "Full film key-art placeholder",
-        caption: "Film key art / Replace with final still",
+        type: "image",
+        src: "./assets/projects/CoverPage1-1.jpg",
+        alt: "Press Play cover artwork page one",
+        caption: "Press Play / Cover artwork 01",
+      },
+      {
+        type: "image",
+        src: "./assets/projects/coverPage2.jpg",
+        alt: "Press Play cover artwork page two",
+        caption: "Press Play / Cover artwork 02",
       },
       ...sharedGallery,
     ],
@@ -168,17 +175,24 @@ export const projects = [
     category: "3D Animation & Visual Effects",
     shortDescription:
       "Project description, effects breakdown, and final visuals are ready to be added.",
-    cover: "./assets/projects/caffiction.svg",
+    cover: "./assets/projects/Caffiction Cover foe web.png",
+    coverLayout: "wide",
     coverAlt:
-      "Monochrome still-life placeholder of a coffee cup with surreal rising steam",
+      "Caffiction 3D animation and visual effects cover artwork",
     intro:
       "An overstressed designer who relies on coffee to keep working as caffeine fuels a vicious cycle of overtime and physical exhaustion.",
     gallery: [
       {
-        type: "dachangjing2 (ps)",
-        src: "./assets/projects/caffiction.svg",
-        alt: "Full still-life key art placeholder",
-        caption: "Key visual / Replace with final render",
+        type: "image",
+        src: "./assets/projects/Caffiction_Final.png",
+        alt: "Caffiction final animation still",
+        caption: "Caffiction / Final animation still",
+      },
+      {
+        type: "image",
+        src: "./assets/projects/dachangjing2（ps).png",
+        alt: "Caffiction production visual",
+        caption: "Caffiction / Production visual",
       },
       ...sharedGallery,
     ],
@@ -194,17 +208,18 @@ export const projects = [
     category: "2D Concept Design / Visual Development",
     shortDescription:
       "Project description and visual development notes are ready to be added.",
-    cover: "./assets/projects/solace.svg",
+    cover: "./assets/projects/Solace_Cover2.png",
+    coverLayout: "wide",
     coverAlt:
-      "Monochrome concept-art placeholder with two abstract figures in a soft landscape",
+      "Solace concept artwork",
     intro:
       "In a future where humans achieve mechanical immortality but lose their emotions, the ABEBE Project uses memory objects to restore feelings. As emotions become commodities, genuine human connections are lost.",
     gallery: [
       {
-        type: "Solace_Cover2",
-        src: "./assets/projects/solace.svg",
-        alt: "Full project cover artwork placeholder",
-        caption: "Cover artwork / Replace with final image",
+        type: "image",
+        src: "./assets/projects/Solace_Cover2.png",
+        alt: "Solace final concept artwork",
+        caption: "Solace / Final concept artwork",
       },
       ...sharedGallery,
     ],
