@@ -146,10 +146,7 @@ export const projects = [
     coverAlt:
       "Monochrome 3D animation placeholder with a dark screen and abstract play symbol",
     intro:
-      "A developing animated short film. Add logline, duration, visual language, and production context here.",
-    contribution:
-      "Add your personal roles and responsibilities, from concept development through final delivery.",
-    credits: "Editable credit line / Add collaborators only when confirmed.",
+      "Sylvora was born from the first cycle of dawn and dusk. She is an ancient deity who governs both the endless flow and the eternal return of time.",
     gallery: [
       {
         type: "CoverPage1-1",
@@ -175,10 +172,7 @@ export const projects = [
     coverAlt:
       "Monochrome still-life placeholder of a coffee cup with surreal rising steam",
     intro:
-      "A developing 3D animation and effects project. Add the narrative premise, visual direction, and sound world here.",
-    contribution:
-      "Add your personal roles and responsibilities, from concept development through final delivery.",
-    credits: "Editable credit line / Add collaborators only when confirmed.",
+      "An overstressed designer who relies on coffee to keep working as caffeine fuels a vicious cycle of overtime and physical exhaustion.",
     gallery: [
       {
         type: "dachangjing2 (ps)",
@@ -204,10 +198,7 @@ export const projects = [
     coverAlt:
       "Monochrome concept-art placeholder with two abstract figures in a soft landscape",
     intro:
-      "A developing visual development study. Add the project's central idea, emotional territory, and intended form here.",
-    contribution:
-      "Add your personal roles and responsibilities, from concept development through final delivery.",
-    credits: "Editable credit line / Add collaborators only when confirmed.",
+      "In a future where humans achieve mechanical immortality but lose their emotions, the ABEBE Project uses memory objects to restore feelings. As emotions become commodities, genuine human connections are lost.",
     gallery: [
       {
         type: "Solace_Cover2",
