@@ -44,26 +44,7 @@ export const site = {
   },
 };
 
-const sharedGallery = [
-  {
-    type: "image",
-    src: "./assets/detail/storyboard.svg",
-    alt: "Storyboard placeholder with nine monochrome panels",
-    caption: "Storyboard / Replace with project-specific frames",
-  },
-  {
-    type: "image",
-    src: "./assets/detail/character-study.svg",
-    alt: "Character study placeholder with abstract monochrome silhouettes",
-    caption: "Character study / Replace with development drawings",
-  },
-  {
-    type: "image",
-    src: "./assets/detail/process.svg",
-    alt: "Production process placeholder with a geometric rendering diagram",
-    caption: "Production process / Replace with behind-the-scenes material",
-  },
-];
+const sharedGallery = [];
 
 const sharedSections = (project) => [
   {
