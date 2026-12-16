@@ -1,3 +1,16 @@
+@font-face {
+  font-family: "Portfolio Serif";
+  src: local("Georgia"), local("Times New Roman");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Portfolio Sans";
+  src: local("Arial"), local("Helvetica Neue");
+  font-display: swap;
+}
+
+:root {
   --paper: #f3f1eb;
   --paper-bright: #fbfaf7;
   --ink: #11110f;
