@@ -703,4 +703,3 @@ window.addEventListener("hashchange", () => renderRoute());
 reducedMotion.addEventListener?.("change", setupReveals);
 
 renderRoute({ initial: true });
-```
