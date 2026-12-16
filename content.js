@@ -106,7 +106,7 @@ const sharedSections = (project) => [
 
 export const projects = [
   {
-    id: "solace",
+    id: "Solace_Cover2",
     title: "Solace",
     year: "2026",
     category: "2D Concept Design / Visual Development",
@@ -135,7 +135,7 @@ export const projects = [
     }),
   },
   {
-    id: "press-play",
+    id: "CoverPage1-1",
     title: "Press Play",
     year: "2026",
     category: "3D Animated Short Film",
@@ -165,7 +165,7 @@ export const projects = [
     }),
   },
   {
-    id: "caffiction",
+    id: "dachangjing2 (ps)",
     title: "Caffiction",
     year: "2026",
     category: "3D Animation / Visual Effects",
@@ -191,6 +191,35 @@ export const projects = [
     videos: [],
     sections: sharedSections({
       title: "Caffiction",
+    }),
+  },
+  {
+    id: "Solace_Cover2",
+    title: "Solace",
+    year: "2026",
+    category: "2D Concept Design / Visual Development",
+    shortDescription:
+      "Project description and visual development notes are ready to be added.",
+    cover: "./assets/projects/solace.svg",
+    coverAlt:
+      "Monochrome concept-art placeholder with two abstract figures in a soft landscape",
+    intro:
+      "A developing visual development study. Add the project's central idea, emotional territory, and intended form here.",
+    contribution:
+      "Add your personal roles and responsibilities, from concept development through final delivery.",
+    credits: "Editable credit line / Add collaborators only when confirmed.",
+    gallery: [
+      {
+        type: "image",
+        src: "./assets/projects/solace.svg",
+        alt: "Full project cover artwork placeholder",
+        caption: "Cover artwork / Replace with final image",
+      },
+      ...sharedGallery,
+    ],
+    videos: [],
+    sections: sharedSections({
+      title: "Solace",
     }),
   },
   {
