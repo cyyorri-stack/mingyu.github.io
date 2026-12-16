@@ -122,7 +122,7 @@ export const projects = [
     credits: "Editable credit line / Add collaborators only when confirmed.",
     gallery: [
       {
-        type: "image",
+        type: "Syl_Render with Scene2_ps",
         src: "./assets/projects/solace.svg",
         alt: "Full project cover artwork placeholder",
         caption: "Cover artwork / Replace with final image",
@@ -152,7 +152,7 @@ export const projects = [
     credits: "Editable credit line / Add collaborators only when confirmed.",
     gallery: [
       {
-        type: "image",
+        type: "CoverPage1-1",
         src: "./assets/projects/press-play.svg",
         alt: "Full film key-art placeholder",
         caption: "Film key art / Replace with final still",
@@ -181,7 +181,7 @@ export const projects = [
     credits: "Editable credit line / Add collaborators only when confirmed.",
     gallery: [
       {
-        type: "image",
+        type: "dachangjing2 (ps)",
         src: "./assets/projects/caffiction.svg",
         alt: "Full still-life key art placeholder",
         caption: "Key visual / Replace with final render",
@@ -210,7 +210,7 @@ export const projects = [
     credits: "Editable credit line / Add collaborators only when confirmed.",
     gallery: [
       {
-        type: "image",
+        type: "Solace_Cover2",
         src: "./assets/projects/solace.svg",
         alt: "Full project cover artwork placeholder",
         caption: "Cover artwork / Replace with final image",
