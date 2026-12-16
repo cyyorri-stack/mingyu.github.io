@@ -106,10 +106,10 @@ const sharedSections = (project) => [
 
 export const projects = [
   {
-    id: "Solace_Cover2",
-    title: "Solace",
+    id: "Syl_Render with Scene2_ps",
+    title: "Sylvora",
     year: "2026",
-    category: "2D Concept Design / Visual Development",
+    category: "3D Character Design",
     shortDescription:
       "Project description and visual development notes are ready to be added.",
     cover: "./assets/projects/solace.svg",
@@ -138,7 +138,7 @@ export const projects = [
     id: "CoverPage1-1",
     title: "Press Play",
     year: "2026",
-    category: "3D Animated Short Film",
+    category: "3D Animation",
     shortDescription:
       "Project synopsis, format, duration, and production notes are ready to be added.",
     cover: "./assets/projects/press-play.svg",
@@ -168,7 +168,7 @@ export const projects = [
     id: "dachangjing2 (ps)",
     title: "Caffiction",
     year: "2026",
-    category: "3D Animation / Visual Effects",
+    category: "3D Animation & Visual Effects",
     shortDescription:
       "Project description, effects breakdown, and final visuals are ready to be added.",
     cover: "./assets/projects/caffiction.svg",
@@ -224,9 +224,9 @@ export const projects = [
   },
   {
     id: "graduation-project",
-    title: "Graduation Project",
+    title: "The Observer Effect",
     year: "2026",
-    category: "3D Animation / Concept Development",
+    category: "Music Video",
     shortDescription:
       "Project introduction, concept development, and production material are ready to be added.",
     cover: "./assets/projects/graduation-project.svg",
@@ -253,9 +253,9 @@ export const projects = [
   },
   {
     id: "miao-and-gu",
-    title: "Miao & Gu",
+    title: "Tale of Gu Healer",
     year: "2026",
-    category: "3D Character Design / Game Visual Development",
+    category: "Game Design / Demo",
     shortDescription:
       "Character notes, world-building, and game visual development are ready to be added.",
     cover: "./assets/projects/miao-and-gu.svg",
