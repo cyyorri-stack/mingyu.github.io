@@ -2,7 +2,7 @@ export const site = {
   name: "Mingyu Cai",
   title: "3D Animation & Digital Media",
   cover: {
-    src: "./assets/cover/Syl_Render_with_Scene2_ps.png",
+    src: "./assets/cover/Syl_Render_with Scene2_ps.png",
     alt: "LIMINAL wordmark with a finely drawn black-and-white balance scale",
     width: 4961,
     height: 2776,
