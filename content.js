@@ -76,7 +76,7 @@ const sharedSections = (project) => [
 
 export const projects = [
   {
-    id: "Syl_Render with Scene2_ps",
+    id: "Syl_Render_with_Scene2_ps",
     title: "Sylvora",
     year: "2026",
     category: "3D Character Design",
@@ -106,7 +106,7 @@ export const projects = [
     }),
   },
   {
-    id: "CoverPage1-1",
+    id: "CoverPage1_1",
     title: "Press Play",
     year: "2026",
     category: "3D Animation",
@@ -139,7 +139,7 @@ export const projects = [
     }),
   },
   {
-    id: "dachangjing2 (ps)",
+    id: "Caffiction_CCover",
     title: "Caffiction",
     year: "2026",
     category: "3D Animation & Visual Effects",
