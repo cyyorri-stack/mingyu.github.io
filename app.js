@@ -131,11 +131,8 @@ function workPage() {
       </p>
     </section>
     ${worksSection()}
-<iframe width="560" height="315" src="https://www.youtube.com/embed/q-1N_9RzBSk?si=cLD-r1ln5fK_oroo" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-<iframe width="560" height="315" src="https://www.youtube.com/embed/Zu1GRRgEWDw?si=MhV424nyLO2KApzO" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
- <iframe width="560" height="315" src="https://www.youtube.com/embed/q-1N_9RzBSk?si=S9IdxeLy6pGLVz_r" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
- <iframe width="560" height="315" src="https://www.youtube.com/embed/Zu1GRRgEWDw?si=yHmR8CQU6Zy2o5JK" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-  `;
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/q-1N_9RzBSk?si=bhYr1m0c-zLEOl0s" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    `;
 }
 
 function aboutPage() {
