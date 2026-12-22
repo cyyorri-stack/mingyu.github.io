@@ -39,9 +39,9 @@ const sharedSections = (project) => [
   {
     number: "01",
     label: "Inspiration & Concept",
-    title: "The first question.",
+    title: "Time Anxiety",
     body: [
-      `Use this chapter to introduce the idea, visual references, research, and conceptual development behind ${project.title}.`,
+      `[In modern society, time has become a quantifiable, consumable resource. Regulated by schedules, performance metrics and algorithms, people spilt life into efficient time fragments. Age, career and FOMO anxieties trap them in an endless chase for time they can never hold..`,
       "Add specific project notes, source imagery, and process material in the central project data file.",
     ],
   },
@@ -86,11 +86,11 @@ export const projects = [
     coverLayout: "wide",
     coverAlt:
       "Sylvora final character artwork",
-    intro:
-      "A developing visual development study. Add the project's central idea, emotional territory, and intended form here.",
-    contribution:
-      "Add your personal roles and responsibilities, from concept development through final delivery.",
-    credits: "Editable credit line / Add collaborators only when confirmed.",
+    Intro:
+      "Sylvora was born from the first cycle of dawn and dust. She is an ancient deity governs both the endless flow and the eternal return of time.",
+    Keywords:
+      "Linear and Cyclical & Nature and Progress & Balance ",
+    Tools: "Zbrush & Maya & Adobe 3D Substance Painter & Adobe PhotoShop",
     gallery: [
       {
         type: "image",
