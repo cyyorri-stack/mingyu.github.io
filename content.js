@@ -20,7 +20,7 @@ export const site = {
     "Technology and art",
   ],
   skills: {
-    "3D & Animation": "3D modelling, look development, lighting, rendering, animation, visual effects",
+    "3D & Animation": "3D modelling, worldview development, lighting, rendering, animation, visual effects",
     "Design & Concept": "Character design, visual development, environment design, storyboarding",
     "Motion & Media": "Motion graphics, compositing, interactive media, experimental animation",
   },
