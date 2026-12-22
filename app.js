@@ -104,7 +104,7 @@ function homePage() {
         <i aria-hidden="true"></i>
       </a>
     </section>
-
+  
     ${worksSection({ compact: true })}
 
     <section class="home-statement" data-reveal>
@@ -114,6 +114,8 @@ function homePage() {
       </blockquote>
       <a class="text-link" href="#/about">About the artist <span aria-hidden="true">↗</span></a>
     </section>
+     <iframe width="560" height="315" src="https://www.youtube.com/embed/q-1N_9RzBSk?si=bhYr1m0c-zLEOl0s" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/Zu1GRRgEWDw?si=Uisdd1FlbQ9fPWMt" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
   `;
 }
 
@@ -132,6 +134,7 @@ function workPage() {
     </section>
     ${worksSection()}
     <iframe width="560" height="315" src="https://www.youtube.com/embed/q-1N_9RzBSk?si=bhYr1m0c-zLEOl0s" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/Zu1GRRgEWDw?si=Uisdd1FlbQ9fPWMt" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
     `;
 }
 
